@@ -8,7 +8,7 @@ Software Engineer focused on **resilient back-ends**, **complex business logic**
 
 I build and run a multi-tenant ERP for a healthcare and services group: scheduling, billing, financial settlement and fiscal document issuance, where consistency matters more than speed of delivery.
 
-**Now:** full-stack developer at Grupo Avelar, working on the ERP that unifies hospital, clinics, health plans and funeral services. Finishing a B.Sc. in Information Systems at Unimontes (2026).
+**Now:** full-stack mid-level developer at Grupo Avelar, working on the ERP that unifies hospital, clinics, health plans and funeral services. Finishing a B.Sc. in Information Systems at Unimontes (2026).
 
 <br>
 
